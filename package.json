@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@changesets/changelog-github": "1.0.0",
+    "@changesets/cli": "3.0.0",
+    "turbo": "2.10.11"
+  },
+  "name": "@vercel/shop",
+  "packageManager": "pnpm@11.16.0",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "format": "turbo run format",
+    "lint": "turbo run lint",
+    "plugin:install:local": "npx plugins add ./packages/plugin --scope project --yes",
+    "release": "changeset publish",
+    "start": "turbo run start",
+    "test": "turbo run test",
+    "version": "changeset version"
+  }
+}

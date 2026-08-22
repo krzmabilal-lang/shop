@@ -1,0 +1,11 @@
+{
+  "title": "Reference",
+  "pages": [
+    "routes",
+    "env-vars",
+    "shop-config",
+    "storefront-api-permissions",
+    "storefront-api",
+    "troubleshooting"
+  ]
+}

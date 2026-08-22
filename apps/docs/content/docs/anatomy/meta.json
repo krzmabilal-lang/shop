@@ -1,0 +1,17 @@
+{
+  "title": "Features",
+  "pages": [
+    "agent",
+    "authentication",
+    "cart",
+    "pages",
+    "product-card",
+    "navigation",
+    "footer",
+    "proxy",
+    "aeo-geo",
+    "webmcp",
+    "sitemap",
+    "webhooks"
+  ]
+}
